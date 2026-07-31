@@ -3,18 +3,33 @@ body {
     color: #333;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    margin: 0;
 }
+
+header {
+    text-align: center;
+}
+
 
 main {
-    
+    max-width: 800px;
+    padding: 25px;
 }
 
+h2 {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
 section {
 
 }
 
 footer {
+    background-color: brown;
     color: #777;
+    text-align: center;
+    max-width: ;
 }
 
