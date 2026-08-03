@@ -9,6 +9,13 @@ header {
     text-align: center;
 }
 
+section {
+    margin-bottom: 40px;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
 
 main {
     max-width: 800px;
@@ -22,14 +29,18 @@ h2 {
 p {
     text-align: justify;
 }
-section {
-
-}
 
 footer {
     background-color: brown;
     color: #777;
     text-align: center;
-    max-width: ;
+    max-width: 800px;
 }
 
+footer p {
+    text-align: center;
+}
+
+header h2 {
+    background-color: lightgray;
+}
