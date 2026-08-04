@@ -29,3 +29,20 @@ lo copie de gpt:
 - Crear un repositorio con Git y publicarlo en GitHub.
 - Organizar un proyecto con una estructura sencilla.
 - Empezar a documentar el proceso de aprendizaje.
+
+# Preguntas correctas al abordar CSS: 
+
+**Nivel 1: ¿Qué quiero cambiar?**
+
+Cada vez que veas una página, pregúntate:
+
+¿Quiero cambiar el color?
+¿Quiero cambiar el tamaño?
+¿Quiero cambiar la separación?
+¿Quiero cambiar la posición?
+¿Quiero cambiar la tipografía?
+¿Quiero cambiar cómo se comporta en pantallas pequeñas?
+
+**Nivel 2: ¿Qué propiedad controla eso?**
+
+**Nivel 3: Experimentar**
