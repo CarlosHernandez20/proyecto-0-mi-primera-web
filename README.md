@@ -43,6 +43,12 @@ Cada vez que veas una página, pregúntate:
 ¿Quiero cambiar la tipografía?
 ¿Quiero cambiar cómo se comporta en pantallas pequeñas?
 
+Eso reduce muchísimo la cantidad de CSS que necesito buscar.
+
 **Nivel 2: ¿Qué propiedad controla eso?**
 
+Ya no son propiedades para memorizar. Son soluciones a un problema.
+
 **Nivel 3: Experimentar**
+
+
